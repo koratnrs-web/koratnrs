@@ -1,0 +1,4 @@
+﻿Database Password: DB_iOfyTcVzUBXJ0GhL
+Redis Password: Redis_2FuwTfacE59nhBWj
+Admin Password: Admin_hF4SDAmZinsEOYvQ
+JWT Secret: ZWzj7r0unl4NT8Rhp5SewABQGIHcY3vMCDUk2yKbxtm9P1XOfVLFJEdqgi6oas

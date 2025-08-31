@@ -1,0 +1,49 @@
+[debug] [2025-08-31T16:08:05.689Z] ----------------------------------------------------------------------
+[debug] [2025-08-31T16:08:05.691Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ricky\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2025-08-31T16:08:05.691Z] CLI Version:   14.15.0
+[debug] [2025-08-31T16:08:05.691Z] Platform:      win32
+[debug] [2025-08-31T16:08:05.691Z] Node Version:  v20.19.4
+[debug] [2025-08-31T16:08:05.691Z] Time:          Sun Aug 31 2025 23:08:05 GMT+0700 (เวลาอินโดจีน)
+[debug] [2025-08-31T16:08:05.691Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-31T16:08:05.833Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-31T16:08:05.833Z] > authorizing via signed-in user (koratnrs@rockchatn.com)
+[debug] [2025-08-31T16:08:05.834Z] [iam] checking project stock-scribe-analyzer for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-08-31T16:08:05.834Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:05.834Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:05.835Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/stock-scribe-analyzer:testIamPermissions [none]
+[debug] [2025-08-31T16:08:05.835Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/stock-scribe-analyzer:testIamPermissions x-goog-quota-user=projects/stock-scribe-analyzer
+[debug] [2025-08-31T16:08:05.835Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/stock-scribe-analyzer:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-08-31T16:08:07.163Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/stock-scribe-analyzer:testIamPermissions 200
+[debug] [2025-08-31T16:08:07.163Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/stock-scribe-analyzer:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-08-31T16:08:07.163Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:07.163Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:07.164Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/stock-scribe-analyzer [none]
+[debug] [2025-08-31T16:08:11.708Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/stock-scribe-analyzer 404
+[debug] [2025-08-31T16:08:11.708Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/stock-scribe-analyzer {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2025-08-31T16:08:11.709Z] Couldn't get project info from firedata for stock-scribe-analyzer, trying resource manager. Original error: FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/stock-scribe-analyzer had HTTP Error: 404, Requested entity was not found.
+[debug] [2025-08-31T16:08:11.710Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:11.710Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:11.710Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/stock-scribe-analyzer/services/cloudresourcemanager.googleapis.com [none]
+[debug] [2025-08-31T16:08:11.710Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/stock-scribe-analyzer/services/cloudresourcemanager.googleapis.com x-goog-quota-user=projects/stock-scribe-analyzer
+[debug] [2025-08-31T16:08:13.391Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/stock-scribe-analyzer/services/cloudresourcemanager.googleapis.com 200
+[debug] [2025-08-31T16:08:13.391Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/stock-scribe-analyzer/services/cloudresourcemanager.googleapis.com [omitted]
+[debug] [2025-08-31T16:08:13.392Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:13.392Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:13.392Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/stock-scribe-analyzer/services/cloudresourcemanager.googleapis.com:enable [none]
+[debug] [2025-08-31T16:08:13.392Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/stock-scribe-analyzer/services/cloudresourcemanager.googleapis.com:enable x-goog-quota-user=projects/stock-scribe-analyzer
+[debug] [2025-08-31T16:08:13.997Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/stock-scribe-analyzer/services/cloudresourcemanager.googleapis.com:enable 200
+[debug] [2025-08-31T16:08:13.997Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/stock-scribe-analyzer/services/cloudresourcemanager.googleapis.com:enable [omitted]
+[debug] [2025-08-31T16:08:24.019Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:24.019Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:24.019Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/stock-scribe-analyzer [none]
+[debug] [2025-08-31T16:08:25.465Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/stock-scribe-analyzer 200
+[debug] [2025-08-31T16:08:25.465Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/stock-scribe-analyzer {"projectNumber":"153882772707","projectId":"stock-scribe-analyzer","lifecycleState":"ACTIVE","name":"Stock Scribe Analyzer","createTime":"2025-08-31T13:29:51.641853Z","parent":{"type":"organization","id":"831061202998"}}
+[debug] [2025-08-31T16:08:25.466Z] the default site does not exist on the Firebase project; asking Hosting.
+[debug] [2025-08-31T16:08:25.466Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:25.466Z] Checked if tokens are valid: true, expires at: 1756660064461
+[debug] [2025-08-31T16:08:25.467Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/stock-scribe-analyzer/sites pageToken=&pageSize=10
+[debug] [2025-08-31T16:08:26.323Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/stock-scribe-analyzer/sites 404
+[debug] [2025-08-31T16:08:26.323Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/stock-scribe-analyzer/sites {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[error] 
+[error] Error: Assertion failed: resolving hosting target of a site with no site name or target name. This should have caused an error earlier
